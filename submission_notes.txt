@@ -1,5 +1,5 @@
 GitHub Repository Link:
-Paste your real GitHub repository link here.
+https://github.com/diegzgp/bio-css-assignment.git
 
 Short CSS Note:
 One CSS rule I used was the .bio-card rule. This rule added a white background, padding, rounded corners, and a shadow around the main content. It changed the page by making the information feel grouped together instead of spread out on a plain background. This helped the bio page look more organized and easier to read.
